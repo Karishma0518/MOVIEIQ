@@ -6,6 +6,7 @@ A machine learning project that analyses movies and predicts whether a movie wil
 (If you see a "gone to sleep" message, click "Yes, get this app back up!" and wait about a minute.)
 
 ## 3D Data World
+[![MovieIQ 3D world preview](movieiq-3d-preview.png)](https://karishma0518.github.io/MOVIEIQ/movieiq-3d.html)
 
 [Explore MovieIQ in 3D](https://karishma0518.github.io/MOVIEIQ/movieiq-3d.html)
 
