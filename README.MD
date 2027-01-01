@@ -5,9 +5,27 @@ A machine learning project that analyses movies and predicts whether a movie wil
 **Live app:** https://movieiq-karishma.streamlit.app/
 (If you see a "gone to sleep" message, click "Yes, get this app back up!" and wait about a minute.)
 
+## 3D Data World
+
+[Explore MovieIQ in 3D](https://karishma0518.github.io/MOVIEIQ/movieiq-3d.html)
+
+An interactive 3D view of the 2,000 movies in `movies.csv`. Click any object to see its numbers.
+
+- **Towers:** 8 genres (taller = more movies)
+- **Cars:** budget quartiles
+- **Kiosks:** rating bands
+- **People:** popularity groups
+- **Colour on towers and cars:** success rate (revenue > budget)
+
+**Finding:** 80.7% of movies earned more than their budget. Success ranged from 78.2% (big budget) to 84.0% (mid-low budget), which is a small difference.
+
+*Note: Action and movies with no listed genre are not shown as towers. The dataset appears to be synthetic. Built with three.js using an AI-assisted workflow.*
+
+
 ## Files
 - `MovieIQ_analysis.ipynb`: data preparation, EDA, statistical tests, Random Forest model and written answers
 - `MovieIQ.py`: Streamlit app
+- `movieiq-3d.html`: interactive 3D view of the data
 - `movies.csv`: dataset (2000 movies)
 - `model.pkl`: trained Random Forest model
 - `requirements.txt`: libraries needed
